@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hello Test Site</title>
+  <style>
+    body{font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;background:#f4f6fb;color:#222}
+    main{text-align:center}
+    button{font-size:1rem;padding:.6rem 1.2rem;border:0;border-radius:8px;background:#3b6cf6;color:#fff;cursor:pointer}
+    #count{font-size:3rem;margin:1rem 0}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>你好,世界 👋</h1>
+    <p>这是用来测试 site-builder-mcp 的小网站。</p>
+    <div id="count">0</div>
+    <button id="btn">点我 +1</button>
+  </main>
+  <script>
+    let n = 0;
+    document.getElementById('btn').onclick = () => {
+      document.getElementById('count').textContent = ++n;
+    };
+  </script>
+</body>
+</html>
